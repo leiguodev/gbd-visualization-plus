@@ -1,0 +1,9 @@
+streamlit
+pandas
+plotly
+numpy
+matplotlib
+click
+tqdm
+pyarrow
+kaleido
